@@ -1,4 +1,4 @@
-// Copyright 2024 Saorsa Labs
+// Copyright 2024 Saorsa Labs Ltd
 // SPDX-License-Identifier: MIT OR Apache-2.0
 //
 //! MLS key schedule with epoch chaining (RFC 9420 §8 subset, post-quantum).

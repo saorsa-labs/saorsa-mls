@@ -1,4 +1,4 @@
-// Copyright 2024 Saorsa Labs
+// Copyright 2024 Saorsa Labs Ltd
 // SPDX-License-Identifier: MIT OR Apache-2.0
 //
 //! Real `TreeKEM` group (phase P5 of
