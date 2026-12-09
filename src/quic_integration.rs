@@ -1,5 +1,5 @@
 // Copyright 2024 Saorsa Labs Ltd
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT OR Apache-2.0
 
 //! QUIC stream mapping for MLS messages
 

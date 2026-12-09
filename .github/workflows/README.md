@@ -63,7 +63,7 @@ This directory contains comprehensive CI/CD workflows for the Saorsa MLS project
 - **Grouped updates**: Related dependencies updated together
 
 ### **deny.toml** - Dependency Policy
-- **License enforcement**: AGPL-3.0 compatible licenses only
+- **License enforcement**: dependency licence allow-list (crate is MIT OR Apache-2.0)
 - **Security scanning**: Known vulnerability detection
 - **Ban list**: Deprecated and insecure crates blocked
 - **Multiple version detection**: Dependency duplication warnings

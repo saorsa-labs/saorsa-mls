@@ -1,5 +1,5 @@
 // Copyright 2024 Saorsa Labs Ltd
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: MIT OR Apache-2.0
 
 //! Rekey policy tests per SPEC-PROD §3 and SPEC-2 §3
 //!

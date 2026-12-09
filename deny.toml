@@ -16,8 +16,8 @@ allow = [
     "Unicode-3.0",  # Required by unicode-ident
     "CC0-1.0",
     "Unlicense",
-    "AGPL-3.0",  # Our license (deprecated identifier, but valid)
-    "AGPL-3.0-only",  # Our license (preferred identifier)
+    "AGPL-3.0",  # Dependency allowance only; this crate is MIT OR Apache-2.0
+    "AGPL-3.0-only",  # Dependency allowance only; this crate is MIT OR Apache-2.0
     "CDLA-Permissive-2.0",  # Required by webpki-root-certs
     "MPL-2.0",  # Mozilla Public License (permissive-ish)
 ]
