@@ -1,4 +1,4 @@
-// Copyright 2024 Saorsa Labs
+// Copyright 2024 Saorsa Labs Ltd
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 //! FIPS 203/204 Known Answer Tests (KAT) for ML-KEM and ML-DSA

@@ -1,4 +1,4 @@
-// Copyright 2024 Saorsa Labs
+// Copyright 2024 Saorsa Labs Ltd
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 //! Simplified API for MLS group messaging with QUIC stream integration

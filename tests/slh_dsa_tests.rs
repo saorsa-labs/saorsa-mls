@@ -1,4 +1,4 @@
-// Copyright 2024 Saorsa Labs
+// Copyright 2024 Saorsa Labs Ltd
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 //! SLH-DSA (SPHINCS+) signature tests per SPEC-2 §2

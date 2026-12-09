@@ -1,4 +1,4 @@
-// Copyright 2024 Saorsa Labs
+// Copyright 2024 Saorsa Labs Ltd
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 //! Property tests for Forward Secrecy (FS) and Post-Compromise Security (PCS)

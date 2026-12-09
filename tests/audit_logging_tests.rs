@@ -1,4 +1,4 @@
-// Copyright 2024 Saorsa Labs
+// Copyright 2024 Saorsa Labs Ltd
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 //! Audit logging tests per SPEC-PROD §8 and SPEC-2 §8

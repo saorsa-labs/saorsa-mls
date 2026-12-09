@@ -1,4 +1,4 @@
-// Copyright 2024 Saorsa Labs
+// Copyright 2024 Saorsa Labs Ltd
 // SPDX-License-Identifier: MIT OR Apache-2.0
 //
 //! Tests for [`TreeKemGroup::remove_members`] (one commit that removes several
