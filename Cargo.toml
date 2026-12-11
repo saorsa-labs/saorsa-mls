@@ -40,9 +40,6 @@ subtle = "2.5"
 # - ChaCha20-Poly1305 AEAD
 # - ML-KEM and ML-DSA post-quantum algorithms
 
-# Time handling
-chrono = { version = "0.4", features = ["serde"] }
-
 # Async
 tokio = { version = "1.35", features = ["full"] }
 async-trait = "0.1"
