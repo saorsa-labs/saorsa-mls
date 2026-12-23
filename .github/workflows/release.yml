@@ -158,7 +158,7 @@ jobs:
         key: publish-cargo-${{ hashFiles('**/Cargo.lock') }}
 
     - name: Login to crates.io
-      run: cargo login ${{ secrets.CRATES_IO_TOKEN }}
+      run: cargo login ${{ secrets.CARGO_REGISTRY_TOKEN }}
 
     - name: Dry run publish
       run: cargo publish --dry-run --all-features

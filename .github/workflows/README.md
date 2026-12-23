@@ -124,7 +124,7 @@ For full functionality, configure these secrets in your repository:
 
 | Secret | Purpose | Required For |
 |--------|---------|--------------|
-| `CRATES_IO_TOKEN` | Automated publishing | Release workflow |
+| `CARGO_REGISTRY_TOKEN` | Automated publishing | Release workflow |
 | `CODECOV_TOKEN` | Coverage reporting | Coverage workflow |
 
 ## 📈 Performance Impact
