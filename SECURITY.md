@@ -1,5 +1,5 @@
 # Security Policy
 
-- For security vulnerabilities, contact: saorsalabs@gmail.com
-- Do not report vulnerabilities via public issues.
-- Please include a minimal reproducer and affected versions.
+Report vulnerabilities by email to david@saorsalabs.com. Do not open a public issue.
+
+Include the affected version, the impact and a minimal reproducer.
